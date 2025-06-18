@@ -4870,3 +4870,14 @@
 2025-06-18 02:00:25,615 - console - INFO - JSON report saved to: notion_image_report_20250618_020025.json
 2025-06-18 02:00:25,619 - console - INFO - CSV report saved to: notion_image_report_20250618_020025.csv
 2025-06-18 02:00:25,623 - console - INFO - HTML report saved to: notion_image_report_20250618_020025.html
+2025-06-18 19:06:06,802 - console - INFO - Starting scan of item: 21576e46a7f78031b864e019f8639ffc
+2025-06-18 19:06:08,367 - httpx - INFO - HTTP Request: GET https://api.notion.com/v1/databases/21576e46a7f78031b864e019f8639ffc "HTTP/1.1 404 Not Found"
+2025-06-18 19:06:08,369 - console - INFO - Starting to scan page: 21576e46a7f78031b864e019f8639ffc
+2025-06-18 19:06:09,145 - httpx - INFO - HTTP Request: GET https://api.notion.com/v1/pages/21576e46a7f78031b864e019f8639ffc "HTTP/1.1 404 Not Found"
+2025-06-18 19:06:09,147 - console - ERROR - Error getting page title: Could not find page with ID: 21576e46-a7f7-8031-b864-e019f8639ffc. Make sure the relevant pages and databases are shared with your integration.
+2025-06-18 19:06:09,148 - console - INFO - Scanning page: Untitled Page (21576e46a7f78031b864e019f8639ffc)
+2025-06-18 19:06:09,609 - httpx - INFO - HTTP Request: GET https://api.notion.com/v1/blocks/21576e46a7f78031b864e019f8639ffc/children "HTTP/1.1 404 Not Found"
+2025-06-18 19:06:09,610 - console - ERROR - Failed to get block children for 21576e46a7f78031b864e019f8639ffc: Could not find block with ID: 21576e46-a7f7-8031-b864-e019f8639ffc. Make sure the relevant pages and databases are shared with your integration.
+2025-06-18 19:06:09,612 - console - INFO - JSON report saved to: result\20250618_190609\notion_image_report.json
+2025-06-18 19:06:09,613 - console - INFO - CSV report saved to: result\20250618_190609\notion_image_report.csv
+2025-06-18 19:06:09,615 - console - INFO - HTML report saved to: result\20250618_190609\notion_image_report.html

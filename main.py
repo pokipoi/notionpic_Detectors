@@ -573,36 +573,44 @@ def main():
         print("Error: No page or database ID specified. Use --id parameter")
         return
     
+
     try:
         detector = NotionImageDetector(notion_token, args.workspace)
         
         report = detector.scan_item(args.id)
         
+        # 创建结果文件夹
+        result_folder = create_result_folder()
+        
         # 确定输出基本文件名
         base_filename = args.output
         if not base_filename:
-            timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-            base_filename = f"notion_image_report_{timestamp}"
+            base_filename = "notion_image_report"
+        
+        # 生成完整路径
+        base_path = os.path.join(result_folder, base_filename)
         
         # 生成报告
         formats = args.formats.lower().split(',')
         report_files = []
         
         if 'json' in formats:
-            json_file = detector.save_report_json(f"{base_filename}.json")
+            json_file = detector.save_report_json(f"{base_path}.json")
             report_files.append(json_file)
             
         if 'csv' in formats:
-            csv_file = detector.save_report_csv(f"{base_filename}.csv")
+            csv_file = detector.save_report_csv(f"{base_path}.csv")
             report_files.append(csv_file)
             
         if 'md' in formats:
-            md_file = detector.save_report_markdown(f"{base_filename}.md")
+            md_file = detector.save_report_markdown(f"{base_path}.md")
             report_files.append(md_file)
             
         if 'html' in formats:
-            html_file = detector.save_report_html(f"{base_filename}.html")
+            html_file = detector.save_report_html(f"{base_path}.html")
             report_files.append(html_file)
+        
+
         
         # 输出扫描摘要
         print(f"\nScan complete!")
