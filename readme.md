@@ -1,6 +1,7 @@
-# Notion 外部图像检测工具（增强版）
+# Notion 外部图像检测工具
 
-根据您的需求，我已创建了增强版的 Notion 外部图像检测工具，专注于全面的检测和详细的报告生成，不再尝试自动替换图片。
+我的许多notion文章中都嵌入了连接到外部网站的图片，这有一个风险，当外部网站倒闭或者无法访问时，我的图片就无法加载导致丢失.
+该工具使用notion API帮我自动检测图片是否是外部连接的,同时生成记录,记录包括图片块的连接。
 
 ## 主要功能和改进
 
@@ -27,32 +28,30 @@
 - 生成直接链接到 Notion 页面和块的 URL
 - 用户可以一键跳转到需要替换的图片位置
 
-### 完全删除了图片上传功能
 
-- 专注于检测和报告，不再尝试自动替换
 
 ## 使用说明
 
 ### 1. 安装依赖
-
+~~~
 pip install notion-client requests
-
+~~~
 ### 2. 基本扫描
-
+~~~
 python notion_image_detector.py --id 21576e46a7f78031b864e019f8639ffc
-
+~~~
 ### 3. 指定工作区 URL（如果你使用自定义域名）
-
+~~~
 python notion_image_detector.py --id 21576e46a7f78031b864e019f8639ffc --workspace "https://notion.yourcompany.com"
-
+~~~
 ### 4. 自定义报告格式
-
+~~~
 python notion_image_detector.py --id 21576e46a7f78031b864e019f8639ffc --formats "html,csv"
-
+~~~
 ### 5. 指定报告文件名
-
+~~~
 python notion_image_detector.py --id 21576e46a7f78031b864e019f8639ffc --output "my_report"
-
+~~~
 ## HTML 报告特性
 
 HTML 报告包含以下交互功能:

@@ -1,7 +1,4 @@
-notion_image_report_20250618_020025.json
 config.py
-result/20250618_190609/notion_image_report.csv
-result/20250618_190609/notion_image_report.html
-result/20250618_190609/notion_image_report.json
-__pycache__/config.cpython-38.pyc
+__pycache__/
 notion_image_detector.log
+result/
