@@ -38,19 +38,19 @@ pip install notion-client requests
 ~~~
 ### 2. 基本扫描
 ~~~
-python notion_image_detector.py --id 21576e46a7f78031b864e019f8639ffc
+python notion_image_detector.py --id 215r6e46a7fj8031b864e019f8u39ffc
 ~~~
 ### 3. 指定工作区 URL（如果你使用自定义域名）
 ~~~
-python notion_image_detector.py --id 21576e46a7f78031b864e019f8639ffc --workspace "https://notion.yourcompany.com"
+python notion_image_detector.py --id 215r6e46a7fj8031b864e019f8u39ffc --workspace "https://notion.yourcompany.com"
 ~~~
 ### 4. 自定义报告格式
 ~~~
-python notion_image_detector.py --id 21576e46a7f78031b864e019f8639ffc --formats "html,csv"
+python notion_image_detector.py --id 215r6e46a7fj8031b864e019f8u39ffc --formats "html,csv"
 ~~~
 ### 5. 指定报告文件名
 ~~~
-python notion_image_detector.py --id 21576e46a7f78031b864e019f8639ffc --output "my_report"
+python notion_image_detector.py --id 215r6e46a7fj8031b864e019f8u39ffc --output "my_report"
 ~~~
 ## HTML 报告特性
 
@@ -60,3 +60,26 @@ HTML 报告包含以下交互功能:
 2. **搜索**: 可以搜索页面标题、URL等信息
 3. **预览**: 缩略图点击可放大查看
 4. **直接链接**: 可直接点击前往 Notion 编辑页面
+
+### 如何获取 Notion 页面或数据库的 ID
+
+1. **打开 Notion 页面或数据库**:
+   - 在浏览器中打开你想要检测的页面或数据库。
+
+2. **检查 URL**:
+   - Notion 的 URL 通常类似于：
+     ```
+     https://www.notion.so/YourPageName-215r6e46a7fj8031b864e019f8u39ffc
+     ```
+   - 其中，`215r6e46a7fj8031b864e019f8u39ffc` 就是页面或数据库的 ID。
+
+3. **复制 ID**:
+   - 从 URL 中复制 ID（通常是 32 个字符的字符串）。
+
+4. **使用 ID**:
+   - 将该 ID 作为 `--id` 参数的值传递给脚本，例如：
+     ```bash
+     python notion_image_detector.py --id 215r6e46a7fj8031b864e019f8u39ffc
+     ```
+
+如果页面或数据库的 URL 使用了自定义域名，ID 的位置仍然相同。
